@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<plugin
+    id="com.secondscreencordova.secondscreen"
+    version="1.0.0"
+    xmlns="http://apache.org/cordova/ns/plugins/1.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <name>SecondScreenPlugin</name>
+
+<js-module name="SecondScreenPlugin" src="www/SecondScreenPlugin.js">
+    <!-- clobber กับ cordova.plugins.SecondScreenPlugin -->
+    <clobbers target="cordova.plugins.SecondScreenPlugin" />
+</js-module>
+
+
+    <platform name="android">
+
+        <config-file target="res/xml/config.xml" parent="/*">
+            <feature name="SecondScreenPlugin">
+                <param
+                    name="android-package"
+                    value="com.secondscreencordova.secondscreen.SecondScreenPlugin" />
+            </feature>
+        </config-file>
+
+        <source-file
+            src="src/android/SecondScreenPlugin.java"
+            target-dir="com/secondscreencordova/secondscreen" />
+
+        <source-file
+            src="src/android/SecondScreenPresentation.java"
+            target-dir="com/secondscreencordova/secondscreen" />
+
+        <!-- <asset
+            src="www/assets/second-screen"
+            target="www/assets/second-screen" /> -->
+
+    </platform>
+</plugin>

@@ -1,0 +1,12 @@
+{
+  "name": "cordova-plugin-second-screen",
+  "version": "1.0.0",
+  "description": "Cordova plugin for communicating with second screen",
+  "cordova": {
+    "id": "com.secondscreencordova.secondscreen",
+    "platforms": ["android"]
+  },
+  "keywords": ["cordova", "plugin", "second-screen"],
+  "author": "PreeDeer",
+  "license": "Apache-2.0"
+}
